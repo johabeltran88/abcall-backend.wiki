@@ -80,5 +80,5 @@ Hasta el momento solo se han realizado pruebas de la ejecución de los github ac
 
 ### Value chart
 
-[Value chart]()
+[Value chart](https://docs.google.com/spreadsheets/d/1UuiHBFw5ju3kwptyu51Q0NG9MYsBqhBlKePGkXl9JkA/edit?usp=sharing)
 
