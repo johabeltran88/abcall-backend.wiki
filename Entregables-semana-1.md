@@ -23,5 +23,12 @@
 
 * [Integración continúa en Heroku](https://dashboard.heroku.com/apps/abcall-web/deploy/github) Se creó una aplicación para desplegar bajo node js el frontend de abcall, en donde se configuró el despliegue continúo mediante el repositorio de github desde la rama main del proyecto. Con esto, cada vez que se haga un release a la rama main se va desplegar en Heroku la versión actualizada de la aplicación.
 
+#### Repositorio Frontend Móvil
+
+##### Github actions
+
+* [Integración de feature branch a develop]() Este pipeline se asegura que al realizar un push sobre una rama que contenga el nombre "feature" y que además el commit tenga la palabra deploy se realice un merge desde develop y así mismo ejecuta los test unitarios, si los test unitarios son correctos y cumplen con la cobertura de código configurada, se realiza el merge desde feature hacía develop.
+* [Generación de rama release]() Este pipeline se asegura que al realizar un push sobre la rama develop y si el commit tiene la palabra "release" se ejecuten las pruebas unitarias en develop; si los test unitarios son correctos y cumplen con la cobertura de código configurada, se crea la rama de release.
+
 
 
