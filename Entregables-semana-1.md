@@ -30,5 +30,15 @@
 * [Integración de feature branch a develop]() Este pipeline se asegura que al realizar un push sobre una rama que contenga el nombre "feature" y que además el commit tenga la palabra deploy se realice un merge desde develop y así mismo ejecuta los test unitarios, si los test unitarios son correctos y cumplen con la cobertura de código configurada, se realiza el merge desde feature hacía develop.
 * [Generación de rama release]() Este pipeline se asegura que al realizar un push sobre la rama develop y si el commit tiene la palabra "release" se ejecuten las pruebas unitarias en develop; si los test unitarios son correctos y cumplen con la cobertura de código configurada, se crea la rama de release.
 
+### Sprint backlog y asignación por integrante
+
+[Jira sprint 1](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+
+### Commits y PR
+
+[Repositorio backend](https://github.com/johabeltran88/abcall-backend)
+[Repositorio Frontend wed](https://github.com/Esteban1099/abcall-web)
+[Repositorio móvil](https://github.com/johabeltran88/abcall-mobile)
+
 
 
