@@ -60,4 +60,16 @@
 |Al generar un conflicto en el merge, se debe notificar al compañero y reunirnos para solucionar el conflicto  | Cualquier integrante del grupo | merge-Conflicts| Repositorio remoto|
 |El repositorio de trabajo va a manejar Git Action, por lo tanto se estableció que para realizar merge entre las ramas feature y develop se deberá usar el comentario en el commit debe contener "deploy" y para realizar el commit desde develop a main el comentario debe contener la palabra "Release". | Cualquier integrante del grupo | commit - push |Repositorio remoto|
 
+### Ejecución de pruebas
+
+Hasta el momento solo se han realizado pruebas de la ejecución de los github actions y con estas algunas pruebas unitarias para su verificación.
+
+[Evidencias github actions backend](https://github.com/Esteban1099/abcall-web/actions)
+
+[Evidencias github actions frontend](https://github.com/Esteban1099/abcall-web/actions)
+
+[Evidencias github actions móvil]()
+
+
+
 
