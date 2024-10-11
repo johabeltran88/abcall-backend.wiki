@@ -78,3 +78,7 @@ Hasta el momento solo se han realizado pruebas de la ejecución de los github ac
 
 [Velocity chart](https://docs.google.com/spreadsheets/d/1IiTjcgTwaYj1Md6pSz42WnfAlBD3ham1vU7y1bXKaHE/edit?gid=0#gid=0)
 
+### Value chart
+
+[Value chart]()
+
