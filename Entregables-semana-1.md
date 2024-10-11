@@ -44,14 +44,14 @@
 
 ### Flujo de trabajo y estrategia de versionamiento
 
-## Ramas
+#### Ramas
 | Nombre rama |Propósito |
 |------------------------|--------------|
 |main|Contiene cada una de las versiones del producto. La última versión de esta rama es la que está desplegada en producción|
 |develop|Rama en la que se integran las nuevas funcionalidades del producto. Contiene la historia detallada de la evolución del producto|
 |feature - *|Rama temporal para el desarrollo de cada historia de usuario; el "*" será reemplazado por el nombre de la tarea en Jira|
 
-## Acuerdos
+#### Acuerdos
 | Acción| Quién | Cuándo | Dónde |
 |------------------------|--------------|-----------------|-----------------|
 | Los mensajes de los commits deben tener el identificador de la historia de usuario asociada al desarrollo – texto indicando que se ajusto| Cualquier integrante del grupo | Commit | Repositorio local y remoto de acuerdo a la funcionalidad|
