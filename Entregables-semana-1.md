@@ -70,5 +70,9 @@ Hasta el momento solo se han realizado pruebas de la ejecución de los github ac
 
 [Evidencias github actions móvil]()
 
+### Burndown chart
 
+[Sprint brundown chart](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/reports/burndown?source=overview)
+
+### Velocity chart
 
