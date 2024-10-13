@@ -68,7 +68,7 @@ Hasta el momento solo se han realizado pruebas de la ejecución de los github ac
 
 [Evidencias github actions frontend](https://github.com/Esteban1099/abcall-web/actions)
 
-[Evidencias github actions móvil]()
+[Evidencias github actions móvil](https://github.com/johabeltran88/abcall-mobile/actions)
 
 ### Burndown chart
 
