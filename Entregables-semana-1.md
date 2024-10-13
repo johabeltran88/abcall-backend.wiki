@@ -40,7 +40,7 @@
 
 [Repositorio Frontend wed](https://github.com/Esteban1099/abcall-web)
 
-[Repositorio móvil](https://github.com/johabeltran88/abcall-mobile)
+[Repositorio móvil](https://github.com/johabeltran88/abcall-mobile/tree/develop
 
 ### Flujo de trabajo y estrategia de versionamiento
 
