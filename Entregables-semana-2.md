@@ -88,3 +88,8 @@ Evidencia de los actions y la ejecución de pruebas automática
 ![image](https://github.com/user-attachments/assets/cdf2ea43-3ca0-475d-a433-e32283d74fc1)
 
 ![image](https://github.com/user-attachments/assets/dcd0b3a8-7d0e-420a-b3d6-772ae6aaf197)
+
+## Evidencias de cierre de sprint
+
+### Burndown chart
+
