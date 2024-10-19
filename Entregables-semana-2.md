@@ -91,5 +91,5 @@ Evidencia de los actions y la ejecución de pruebas automática
 
 ## Evidencias de cierre de sprint
 
-### Burndown chart
+[Burndown chart](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/reports/burndown?source=overview)
 
