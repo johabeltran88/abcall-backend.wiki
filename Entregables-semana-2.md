@@ -34,3 +34,15 @@ En todos los repositorios se usó un pipeline para subir el desarrollo desde las
 |Avisar al compañero cuando se realiza un merge al repositorio remoto develop mediante slack |Cualquier integrante del grupo | merge| Repositorio remoto|
 |Al generar un conflicto en el merge, se debe notificar al compañero y reunirnos para solucionar el conflicto  | Cualquier integrante del grupo | merge-Conflicts| Repositorio remoto|
 |El repositorio de trabajo va a manejar Git Action, por lo tanto se estableció que para realizar merge entre las ramas feature y develop se deberá usar el comentario en el commit debe contener "deploy" y para realizar el commit desde develop a main el comentario debe contener la palabra "Release". | Cualquier integrante del grupo | commit - push |Repositorio remoto|
+
+### Ejecución de pruebas
+
+Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e:
+
+#### Pruebas manuales
+
+[Pruebas manuales backend](https://docs.google.com/spreadsheets/d/1IN_qmNW0xpMVKH6zWEder_V3gqESjST6/edit?usp=sharing&ouid=114130762491202943320&rtpof=true&sd=true) no hubo bugs durante su ejecución
+
+[Pruebas manuales frontend](https://docs.google.com/spreadsheets/d/1l1fY3IhEGQBeeJ02jJndCd4KrWDxXuYOTXWW1Jokhwc/edit?usp=sharing)
+
+[Pruebas manuales móvil](https://docs.google.com/spreadsheets/d/1BqucDhbe1VgcJ9HOAlSNkBAQ2zcPzd6t/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
