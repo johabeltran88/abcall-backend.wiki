@@ -63,7 +63,7 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 #### Pruebas e2e
 
-[Postman backend]()
+[Postman backend](https://docs.google.com/spreadsheets/d/1IIF5SipbQV5DWo0hMwSv39oFPRC5yq5j/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
 
 [Pruebas e2e Frontend](https://drive.google.com/file/d/1aCucOz1kppDGnP9YdQ3OHatMSzRbWQd8/view?usp=sharing)
 
