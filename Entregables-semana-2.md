@@ -37,11 +37,11 @@ En todos los repositorios se usó un pipeline para subir el desarrollo desde las
 
 ### Ejecución de pruebas
 
-Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e:
+Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo bugs durante la ejecución de estas pruebas.
 
 #### Pruebas manuales
 
-[Pruebas manuales backend](https://docs.google.com/spreadsheets/d/1IN_qmNW0xpMVKH6zWEder_V3gqESjST6/edit?usp=sharing&ouid=114130762491202943320&rtpof=true&sd=true) no hubo bugs durante su ejecución
+[Pruebas manuales backend](https://docs.google.com/spreadsheets/d/1IN_qmNW0xpMVKH6zWEder_V3gqESjST6/edit?usp=sharing&ouid=114130762491202943320&rtpof=true&sd=true)
 
 [Pruebas manuales frontend](https://docs.google.com/spreadsheets/d/1l1fY3IhEGQBeeJ02jJndCd4KrWDxXuYOTXWW1Jokhwc/edit?usp=sharing)
 
