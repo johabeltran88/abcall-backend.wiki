@@ -46,3 +46,18 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 [Pruebas manuales frontend](https://docs.google.com/spreadsheets/d/1l1fY3IhEGQBeeJ02jJndCd4KrWDxXuYOTXWW1Jokhwc/edit?usp=sharing)
 
 [Pruebas manuales móvil](https://docs.google.com/spreadsheets/d/1BqucDhbe1VgcJ9HOAlSNkBAQ2zcPzd6t/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
+
+#### Pruebas unitarias
+
+##### Backend
+
+![image](https://github.com/user-attachments/assets/0bba1e7b-10cb-4ee7-becc-ff8d77f9bb77)
+
+##### Frontend
+
+![image](https://github.com/user-attachments/assets/d38bc921-6ae2-43f1-9621-f05239c2f081)
+
+##### Móvil
+
+![image](https://github.com/user-attachments/assets/af839199-1142-4476-93f5-ea7467622ebf)
+
