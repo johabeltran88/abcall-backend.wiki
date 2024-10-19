@@ -96,3 +96,9 @@ Evidencia de los actions y la ejecución de pruebas automática
 [Velocity chart](https://docs.google.com/spreadsheets/d/1IiTjcgTwaYj1Md6pSz42WnfAlBD3ham1vU7y1bXKaHE/edit?usp=sharing)
 
 [Value chart](https://docs.google.com/spreadsheets/d/1UuiHBFw5ju3kwptyu51Q0NG9MYsBqhBlKePGkXl9JkA/edit?usp=sharing)
+
+[Codecoverage chart backend](https://sonarcloud.io/component_measures?metric=coverage&view=treemap&id=mamartinezp123_callcenter)
+
+[Codecoverage chart frontend]()
+
+[Codecoverage chart móvil]()
