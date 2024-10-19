@@ -69,3 +69,22 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 [Pruebas e2e móvil](https://drive.google.com/file/d/1xEYvWU_zZ9WmD7oak7pILkYjfFpB9V5J/view?usp=sharing)
 
+### Peer review
+
+Como se mencionó anteriormente la revisión y aprobación de los PR era obligatoria para pasar a main en todos los repositorios, anexo evidencias de los PRs
+
+[PRs backend](https://github.com/johabeltran88/abcall-backend/pulls?q=is%3Apr+is%3Aclosed)
+
+[PRs frontend](https://github.com/Esteban1099/abcall-web/pulls?q=is%3Apr+is%3Aclosed)
+
+[PRs móvil](https://github.com/johabeltran88/abcall-mobile/pulls?q=is%3Apr+is%3Aclosed)
+
+### Revisión automática de código
+
+Evidencia de los actions y la ejecución de pruebas automática
+
+![image](https://github.com/user-attachments/assets/91dab039-9339-4bbd-945e-b89b63a7d1d8)
+
+![image](https://github.com/user-attachments/assets/cdf2ea43-3ca0-475d-a433-e32283d74fc1)
+
+![image](https://github.com/user-attachments/assets/dcd0b3a8-7d0e-420a-b3d6-772ae6aaf197)
