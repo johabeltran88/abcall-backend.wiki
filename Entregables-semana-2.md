@@ -97,8 +97,10 @@ Evidencia de los actions y la ejecución de pruebas automática
 
 [Value chart](https://docs.google.com/spreadsheets/d/1UuiHBFw5ju3kwptyu51Q0NG9MYsBqhBlKePGkXl9JkA/edit?usp=sharing)
 
-[Codecoverage chart backend](https://sonarcloud.io/component_measures?metric=coverage&view=treemap&id=mamartinezp123_callcenter)
+[Releaseburdown chart](https://docs.google.com/spreadsheets/d/1cTSRwqyL8p1t-Hz89p_uP-oLZ7SEd2fYTKiRSj4Jnnk/edit?usp=sharing)
 
-[Codecoverage chart frontend]()
+[Codecoverage chart backend](https://type-bad-code.com/coverage-backend/)
 
-[Codecoverage chart móvil]()
+[Codecoverage chart frontend](https://type-bad-code.com/coverage-web/)
+
+[Codecoverage chart móvil](https://type-bad-code.com/coverage-mobile/)
