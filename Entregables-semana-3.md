@@ -86,3 +86,25 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 [Pruebas manuales frontend](https://docs.google.com/spreadsheets/d/1l1fY3IhEGQBeeJ02jJndCd4KrWDxXuYOTXWW1Jokhwc/edit?usp=sharing)
 
 [Pruebas manuales móvil](https://docs.google.com/spreadsheets/d/1gYK4LG2sSLtd-WVivjQgUNUjeHyw7Zn4/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
+
+#### Pruebas unitarias
+
+##### Backend
+
+![image](https://github.com/user-attachments/assets/efa9e6c2-f8c3-4a23-aee5-9ede67ed9015)
+
+##### Frontend
+
+![image](https://github.com/user-attachments/assets/ef4a8de5-9f40-4b87-8a3b-877214599481)
+
+##### Móvil
+
+![image](https://github.com/user-attachments/assets/ed2c26b0-5737-423c-9b4d-7df6483363c7)
+
+#### Pruebas e2e
+
+[Postman backend](https://docs.google.com/spreadsheets/d/1IIF5SipbQV5DWo0hMwSv39oFPRC5yq5j/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
+
+[Pruebas e2e Frontend]()
+
+[Pruebas e2e móvil](https://drive.google.com/file/d/10y92vlHw47X0WPYw2nMT2B_Wf5fI0prt/view?usp=sharing)
