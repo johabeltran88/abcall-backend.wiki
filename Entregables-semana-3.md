@@ -118,3 +118,9 @@ Evidencia de los actions y la ejecución de pruebas automática
 ![image](https://github.com/user-attachments/assets/892400fd-8b15-4c19-8865-c5a7dc4cfebf)
 
 ![image](https://github.com/user-attachments/assets/2fc063cf-50a5-4b56-ae0b-db2105354ed7)
+
+### Evidencias de avance semanal
+
+[Burndown chart](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/reports/burndown?source=overview)
+[Velocity chart](https://docs.google.com/spreadsheets/d/1IiTjcgTwaYj1Md6pSz42WnfAlBD3ham1vU7y1bXKaHE/edit?usp=sharing)
+[Value chart](https://docs.google.com/spreadsheets/d/1UuiHBFw5ju3kwptyu51Q0NG9MYsBqhBlKePGkXl9JkA/edit?usp=sharing)
