@@ -108,3 +108,13 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 [Pruebas e2e Frontend]()
 
 [Pruebas e2e móvil](https://drive.google.com/file/d/10y92vlHw47X0WPYw2nMT2B_Wf5fI0prt/view?usp=sharing)
+
+### Revisión automática de código
+
+Evidencia de los actions y la ejecución de pruebas automática
+
+![image](https://github.com/user-attachments/assets/548863e2-e8ba-4b58-9b4f-032dcc6cb29c)
+
+![image](https://github.com/user-attachments/assets/892400fd-8b15-4c19-8865-c5a7dc4cfebf)
+
+![image](https://github.com/user-attachments/assets/2fc063cf-50a5-4b56-ae0b-db2105354ed7)
