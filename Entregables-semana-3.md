@@ -46,8 +46,6 @@ Con respecto al aplicativo móvil, el APK se encuentra en la [raíz del proyecto
 
 ### Commits / pullrequest
 
-### Commits / pullrequest
-
 En todos los repositorios se usó un pipeline para subir el desarrollo desde las ramas de trabajo a la rama develop y main de acuerdo al caso. De la rama develop a master era obligatoria la revisión y aprobación del PR por parte de los compañeros como se observa a continuación en los siguientes links:
 
 [PRs backend](https://github.com/johabeltran88/abcall-backend/pulls?q=is%3Apr+is%3Aclosed)
