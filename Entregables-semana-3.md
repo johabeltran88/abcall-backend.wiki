@@ -1,3 +1,9 @@
+## Funcionalidades
+
+[ABCall Web](https://abcall-web-460072ffa983.herokuapp.com/es-CO/auth)
+
+Con respecto al aplicativo móvil, el APK se encuentra en la [raíz del proyecto](https://github.com/johabeltran88/abcall-mobile) y se podrá descargar en cualquier Androind
+
 ## Configuración del ambiente de trabajo Devops
 
 ### Parametrización de integración continua / despliegue continuo
