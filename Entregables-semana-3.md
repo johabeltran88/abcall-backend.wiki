@@ -36,7 +36,7 @@
 
 [Jira Backlog sprint 2](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
-![image](https://github.com/user-attachments/assets/a46b7b99-9ff7-414b-b8c2-5bd3873a2150)
+![image](https://github.com/user-attachments/assets/633012da-2817-4bb7-ab24-ec3fb2a7d452)
 
 ### Commits / pullrequest
 
