@@ -51,7 +51,7 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 ##### Backend
 
-
+![image](https://github.com/user-attachments/assets/bc46dd7a-e55d-4302-abca-34164bbbc71a)
 
 ##### Frontend
 
@@ -99,10 +99,10 @@ Evidencia de los actions y la ejecución de pruebas automática
 
 [Releaseburdown chart](https://docs.google.com/spreadsheets/d/1cTSRwqyL8p1t-Hz89p_uP-oLZ7SEd2fYTKiRSj4Jnnk/edit?usp=sharing)
 
-[Codecoverage chart backend]()
+[Codecoverage chart backend](https://type-bad-code.com/coverage-backend/)
 
-[Codecoverage chart frontend]()
+[Codecoverage chart frontend](https://type-bad-code.com/coverage-web/)
 
-[Codecoverage chart móvil]()
+[Codecoverage chart móvil](https://type-bad-code.com/coverage-mobile/)
 
 [Retrospectiva Miro]()
