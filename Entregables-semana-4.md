@@ -59,11 +59,11 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 ##### Móvil
 
-
+![image](https://github.com/user-attachments/assets/18b5935e-e3ff-40db-b9c6-e69f0d7bee9b)
 
 #### Pruebas e2e
 
-[Postman backend]()
+[Postman backend](https://docs.google.com/spreadsheets/d/1IIF5SipbQV5DWo0hMwSv39oFPRC5yq5j/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
 
 [Pruebas e2e Frontend](https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-globalnav-goto)
 
