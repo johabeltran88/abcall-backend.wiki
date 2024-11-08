@@ -65,7 +65,7 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 [Postman backend](https://docs.google.com/spreadsheets/d/1IIF5SipbQV5DWo0hMwSv39oFPRC5yq5j/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
 
-[Pruebas e2e Frontend](https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-globalnav-goto)
+[Pruebas e2e Frontend](https://drive.google.com/file/d/10qGnaOy15mk35502usajUAxboL6Qt39M/view?usp=sharing)
 
 [Pruebas e2e móvil](https://drive.google.com/file/d/1bGSkVaZW8N-lYbPhVIjO9GC91f1Me-v8/view?usp=sharing)
 
