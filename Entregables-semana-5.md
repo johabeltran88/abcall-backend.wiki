@@ -117,11 +117,11 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 Evidencia de los actions y la ejecución de pruebas automática
 
-![image](https://github.com/user-attachments/assets/548863e2-e8ba-4b58-9b4f-032dcc6cb29c)
+![image](https://github.com/user-attachments/assets/b618534f-856e-4248-bdb4-8f27f347406c)
 
-![image](https://github.com/user-attachments/assets/892400fd-8b15-4c19-8865-c5a7dc4cfebf)
+![image](https://github.com/user-attachments/assets/4ba67615-3d5e-4454-906b-b02ca636eb42)
 
-![image](https://github.com/user-attachments/assets/2fc063cf-50a5-4b56-ae0b-db2105354ed7)
+![image](https://github.com/user-attachments/assets/7495c378-0268-41b0-99a4-8e255844d02a)
 
 ### Evidencias de avance semanal
 
