@@ -51,15 +51,15 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 ##### Backend
 
-![image](https://github.com/user-attachments/assets/bc46dd7a-e55d-4302-abca-34164bbbc71a)
+![Pruebas unitarias 2](https://github.com/user-attachments/assets/f6f8b60f-8acd-49f5-b81f-13f3dd064a9e)
 
 ##### Frontend
 
-![image](https://github.com/user-attachments/assets/854c18e5-c95a-4256-abf6-0fc798f054cd)
+![image](https://github.com/user-attachments/assets/0189a8e2-eb9c-4ba3-ac4f-568af168af2f)
 
 ##### Móvil
 
-![image](https://github.com/user-attachments/assets/18b5935e-e3ff-40db-b9c6-e69f0d7bee9b)
+![image](https://github.com/user-attachments/assets/0996bb47-e75a-4e72-becb-a8583644bdf3)
 
 #### Pruebas e2e
 
