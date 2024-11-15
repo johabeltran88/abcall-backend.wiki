@@ -65,29 +65,19 @@ Se realizaron 3 tipos de pruebas manuales, unitarias y automáticas e2e, no hubo
 
 [Postman backend](https://docs.google.com/spreadsheets/d/1IIF5SipbQV5DWo0hMwSv39oFPRC5yq5j/edit?usp=sharing&ouid=112916337251866759882&rtpof=true&sd=true)
 
-[Pruebas e2e Frontend](https://drive.google.com/file/d/10qGnaOy15mk35502usajUAxboL6Qt39M/view?usp=sharing)
+[Pruebas e2e Frontend]()
 
-[Pruebas e2e móvil](https://drive.google.com/file/d/1bGSkVaZW8N-lYbPhVIjO9GC91f1Me-v8/view?usp=sharing)
-
-### Peer review
-
-Como se mencionó anteriormente la revisión y aprobación de los PR era obligatoria para pasar a main en todos los repositorios, anexo evidencias de los PRs
-
-[PRs backend](https://github.com/johabeltran88/abcall-backend/pulls?q=is%3Apr+is%3Aclosed)
-
-[PRs frontend](https://github.com/Esteban1099/abcall-web/pulls?q=is%3Apr+is%3Aclosed)
-
-[PRs móvil](https://github.com/johabeltran88/abcall-mobile/pulls?q=is%3Apr+is%3Aclosed)
+[Pruebas e2e móvil](https://drive.google.com/file/d/1nKcgRn0BgKSS7XQt7_Jjy2tSLl0T_Zzp/view?usp=sharing)
 
 ### Revisión automática de código
 
 Evidencia de los actions y la ejecución de pruebas automática
 
-![image](https://github.com/user-attachments/assets/c6d907ca-e292-47e0-9eba-7f905bceb1e0)
+![image](https://github.com/user-attachments/assets/cd833b3e-455a-413f-841a-3286aa62ca0a)
 
-![image](https://github.com/user-attachments/assets/70277aa2-8df2-4b53-aba7-6c442f6f454e)
+![image](https://github.com/user-attachments/assets/205bb3cb-b8ac-40dd-a7d4-8cc76d3f3c8d)
 
-![image](https://github.com/user-attachments/assets/3c6c798d-6a4e-4fec-9166-5c0ef974fed7)
+![image](https://github.com/user-attachments/assets/5f34a6ab-098b-4e27-8e82-dd8c732499ed)
 
 ## Evidencias de cierre de sprint
 
@@ -96,13 +86,3 @@ Evidencia de los actions y la ejecución de pruebas automática
 [Velocity chart](https://docs.google.com/spreadsheets/d/1IiTjcgTwaYj1Md6pSz42WnfAlBD3ham1vU7y1bXKaHE/edit?usp=sharing)
 
 [Value chart](https://docs.google.com/spreadsheets/d/1UuiHBFw5ju3kwptyu51Q0NG9MYsBqhBlKePGkXl9JkA/edit?usp=sharing)
-
-[Releaseburdown chart](https://docs.google.com/spreadsheets/d/1cTSRwqyL8p1t-Hz89p_uP-oLZ7SEd2fYTKiRSj4Jnnk/edit?usp=sharing)
-
-[Codecoverage chart backend](https://type-bad-code.com/coverage-backend/)
-
-[Codecoverage chart frontend](https://type-bad-code.com/coverage-web/)
-
-[Codecoverage chart móvil](https://type-bad-code.com/coverage-mobile/)
-
-[Retrospectiva Miro](https://miro.com/app/board/uXjVLK8Xv7I=/?share_link_id=616140980626)
