@@ -107,4 +107,4 @@ Evidencia de los actions y la ejecución de pruebas automática
 
 [Codecoverage chart móvil](https://type-bad-code.com/coverage-mobile/)
 
-[Retrospectiva Miro]()
+[Retrospectiva Miro](https://miro.com/app/board/uXjVLAq6V60=/?share_link_id=472500782053)
