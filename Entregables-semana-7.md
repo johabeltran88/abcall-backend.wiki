@@ -69,6 +69,15 @@ Se realizaron 4 tipos de pruebas: manuales, unitarias, automáticas e2e y de car
 
 [Pruebas e2e móvil](https://drive.google.com/file/d/1iUFCefeet4Ev8eyJxiyU-PHRgRnmG-9e/view?usp=sharing)
 
+#### Pruebas de carga
+
+Se realizaron pruebas de carga donde se usaron 50, 100, 200 y 500 usuarios virtuales concurrentes durante 3 minutos donde siempre tuvimos respuestas exitosas, evidenciando que el sistema soporta una carga de hasta 500 usuarios virtuales concurrentes sin generar degradación de ninguna de sus instancias:
+
+[Prueba 50 vu por 3 minutos](https://type-bad-code.com/load-test/50vu_3m.html)
+[Prueba 100 vu por 3 minutos](https://type-bad-code.com/load-test/100vu_3m.html)
+[Prueba 200 vu por 3 minutos](https://type-bad-code.com/load-test/200vu_3m.html)
+[Prueba 500 vu por 3 minutos](https://type-bad-code.com/load-test/500vu_3m.html)
+
 ### Revisión automática de código
 
 Evidencia de los actions y la ejecución de pruebas automática
